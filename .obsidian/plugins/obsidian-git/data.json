@@ -1,6 +1,6 @@
 {
-  "commitMessage": "lappy - {{date}}",
-  "autoCommitMessage": "lappy - {{date}}",
+  "commitMessage": "surface - {{date}}",
+  "autoCommitMessage": "surface - {{date}}",
   "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
   "autoSaveInterval": 10,
