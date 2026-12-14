@@ -54,4 +54,6 @@ get eselect-repositories installed add guru waffle-builds
 get git installed
 create dir for all remote git repos at ~/projects/forge
 
-get git 
+get git repos
+
+transfer dot files 
