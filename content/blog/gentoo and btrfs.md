@@ -31,5 +31,12 @@ tags = ["gentoo", "btrfs"]
 
 ______________
 
-starting from scratch:
-btrfs filesystem with snapper and grub-btrfs
+starting from scratch outline:
+
+btrfs filesystem with snapper and grub-btrfs:
+boot using a gentoo live image (easyist imho)
+i follow a few pointers from [xmawja](https://gist.github.com/xmawja/da6a7ee664271631ae5cd4de0dc4f249)
+and the gentoo handbook
+i'm using a linux surface, so i start with a prompt and add DE/WM later
+get gentoo installed using btrfs (i am not comfortable with lvm and crypt on the m$ surface working and even getting mokcert isnhttps://gist.github.com/xmawja/da6a7ee664271631ae5cd4de0dc4f249t working yet - i did have that working on fedora tho, so i know its possible)
+this is done at the beginning with a external mouse and keyboard and a usbc to usba hub
