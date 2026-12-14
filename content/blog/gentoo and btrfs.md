@@ -43,4 +43,15 @@ i'm using a linux surface, so i start with a prompt and add DE/WM later
 
 get gentoo installed using btrfs (i am not comfortable with lvm and crypt on the m$ surface working and even getting mokcert installed
 and working yet - i did have that working on fedora tho, so i know its possible)
+
 this is done at the beginning with a external mouse and keyboard and a usbc to usba hub
+
+use bin kernel for initial boot
+
+boot 
+
+get eselect-repositories installed add guru waffle-builds
+get git installed
+create dir for all remote git repos at ~/projects/forge
+
+get git 
